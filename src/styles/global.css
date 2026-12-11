@@ -64,7 +64,7 @@ img { display: block; }
   min-height: 720px;
   background:
     linear-gradient(90deg, rgba(31,22,16,.82) 0%, rgba(31,22,16,.48) 55%, rgba(31,22,16,.12) 100%),
-    url('/images/laoag-paoay-hero.jpg') center/cover;
+    url('/images/home-hero-paoay-church-side.png') center/cover;
 }
 
 .page-banner {

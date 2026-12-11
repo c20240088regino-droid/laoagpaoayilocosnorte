@@ -15,24 +15,24 @@ export const landmarks = [
     name: 'Malacañang of the North',
     category: 'Presidential Museum',
     description: 'A historic Ilocano residence overlooking Paoay Lake, interpreted through a regional museum.',
-    image: '/images/malacanang-north.jpg',
+    image: '/images/malacanang-north.png',
   },
   {
     name: 'La Paz Sand Dunes',
     category: 'Natural Heritage',
     description: 'Rolling dune landscapes along the coast, home to 4x4 rides and dramatic desert photography.',
-    image: '/images/la-paz-dunes.jpg',
+    image: '/images/la-paz-dunes.png',
   },
   {
     name: 'Museo Ilocos Norte',
     category: 'Cultural Museum',
     description: 'A restored tabacalera complex presenting Ilocano craft, livelihood, faith, and daily life.',
-    image: '/images/museo-ilocos-norte.jpg',
+    image: '/images/museo-ilocos-norte.png',
   },
   {
     name: 'Paoay Lake',
     category: 'Protected Landscape',
     description: 'A quiet freshwater lake beside Malacañang of the North, framed by palms and mountain views.',
-    image: '/images/paoay-lake.jpg',
+    image: '/images/paoay-lake.png',
   },
 ];

@@ -3,13 +3,14 @@ export const festivals = [
     name: 'Pamulinawen Festival',
     month: 'February',
     description: 'Laoag celebrates Saint William, patron of the city, through street dancing, civic pride, and Ilocano music.',
-    image: '/images/pamulinawen-festival.jpg',
+    image: '/images/pamulinawen-festival-poster.png',
+    imageAlt: 'Pamulinawen Festival scenes from Laoag City, Ilocos Norte',
   },
   {
     name: 'Guling-Guling',
     month: 'Before Ash Wednesday',
     description: 'Paoay marks the last celebration before Lent with white flour crowns, traditional clothing, and community visits.',
-    image: '/images/guling-guling-festival.jpg',
+    image: '/images/guling-guling-festival.png',
     imageAlt: 'Festival crowd beneath falling confetti',
   },
   {

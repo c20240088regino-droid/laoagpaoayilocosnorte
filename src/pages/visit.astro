@@ -1,0 +1,45 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import Section from '../components/Section.astro';
+import ContactForm from '../components/ContactForm.astro';
+---
+
+<BaseLayout title="Visitor Guide" description="Plan your trip to Laoag and Paoay with practical travel information and a visitor inquiry form.">
+  <PageHeader
+    eyebrow="Visitor guide & tourism desk"
+    title="Plan your Ilocos Norte visit"
+    intro="Use these practical tips to plan a thoughtful trip through Laoag and Paoay."
+    image="/images/paoay-lake.png"
+  />
+
+  <Section eyebrow="Practical visitor information" title="Plan before you go" intro="Travel details can change; confirm transport schedules, site access, and office hours before your trip.">
+    <div class="grid gap-px border md:grid-cols-3" style="border-color: var(--line); background: var(--line)">
+      <article class="p-7 md:p-9" style="background: var(--surface)">
+        <p class="eyebrow">Getting here</p>
+        <h3 class="display mt-3 text-2xl">Air or road</h3>
+        <p class="mt-3 text-sm leading-7" style="color: var(--muted)">Laoag is served by Laoag International Airport and long-distance buses from Manila. For travel between Laoag, Paoay, and local attractions, check current bus, jeepney, tricycle, or accredited tour options.</p>
+      </article>
+      <article class="p-7 md:p-9" style="background: var(--surface)">
+        <p class="eyebrow">When to visit</p>
+        <h3 class="display mt-3 text-2xl">November to February</h3>
+        <p class="mt-3 text-sm leading-7" style="color: var(--muted)">The cooler, generally drier months are comfortable for sightseeing. Check the weather forecast year-round, especially during typhoon season, and bring sun protection for the dunes.</p>
+      </article>
+      <article class="p-7 md:p-9" style="background: var(--surface)">
+        <p class="eyebrow">Tourism offices</p>
+        <h3 class="display mt-3 text-2xl">Weekdays, daytime</h3>
+        <p class="mt-3 text-sm leading-7" style="color: var(--muted)">Laoag City and Ilocos Norte tourism offices generally follow weekday government office hours (typically 8:00 AM–5:00 PM). Hours may vary on holidays; contact the relevant office ahead to confirm.</p>
+      </article>
+    </div>
+  </Section>
+
+  <Section eyebrow="Tourism inquiry & visitor feedback" title="Get in touch" intro="Have a question about planning a visit or want to share feedback? Use this form to prepare your inquiry.">
+    <div class="grid gap-10 md:grid-cols-[.75fr_1.25fr]">
+      <aside class="border-l-4 border-gold pl-6">
+        <h3 class="display text-3xl">How can we help?</h3>
+        <p class="mt-4 text-sm leading-7" style="color: var(--muted)">Ask about heritage visits, local transport, seasonal travel, festival dates, or accessibility. Confirm time-sensitive information directly with local tourism offices.</p>
+      </aside>
+      <ContactForm />
+    </div>
+  </Section>
+</BaseLayout>
