@@ -1,0 +1,26 @@
+<form class="grid gap-5" action="#" method="post">
+  <div class="grid gap-5 sm:grid-cols-2">
+    <label class="grid gap-2 text-sm font-bold">
+      Name
+      <input required name="name" autocomplete="name" class="h-12 border px-4" style="border-color: var(--line); background: var(--surface)" />
+    </label>
+    <label class="grid gap-2 text-sm font-bold">
+      Email
+      <input required type="email" name="email" autocomplete="email" class="h-12 border px-4" style="border-color: var(--line); background: var(--surface)" />
+    </label>
+  </div>
+  <label class="grid gap-2 text-sm font-bold">
+    I am interested in
+    <select name="interest" class="h-12 border px-4" style="border-color: var(--line); background: var(--surface)">
+      <option>Heritage landmarks</option>
+      <option>Festivals and events</option>
+      <option>Sand dunes and adventure</option>
+      <option>Group travel</option>
+    </select>
+  </label>
+  <label class="grid gap-2 text-sm font-bold">
+    Message
+    <textarea required name="message" rows="5" class="resize-y border p-4" style="border-color: var(--line); background: var(--surface)"></textarea>
+  </label>
+  <button type="submit" class="h-12 w-fit bg-sienna px-7 text-sm font-bold uppercase tracking-widest text-white">Send inquiry</button>
+</form>

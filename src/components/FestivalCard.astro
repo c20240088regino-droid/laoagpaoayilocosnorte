@@ -1,0 +1,27 @@
+---
+interface Props {
+  item: {
+    name: string;
+    month: string;
+    description: string;
+    image: string;
+    imageAlt?: string;
+  };
+  index: number;
+}
+const { item, index } = Astro.props;
+---
+
+<article class="reveal grid border md:grid-cols-[.42fr_1fr]" style="border-color: var(--line); background: var(--surface)">
+  <div class="relative min-h-56 overflow-hidden">
+    <img src={item.image} alt={item.imageAlt ?? item.name} class="absolute inset-0 h-full w-full object-cover" loading="lazy" />
+  </div>
+  <div class="flex items-start gap-5 p-6 md:p-8">
+    <span class="display text-5xl" style="color: var(--line)">0{index + 1}</span>
+    <div>
+      <p class="eyebrow">{item.month}</p>
+      <h3 class="display mt-2 text-3xl">{item.name}</h3>
+      <p class="mt-3 text-sm leading-7" style="color: var(--muted)">{item.description}</p>
+    </div>
+  </div>
+</article>

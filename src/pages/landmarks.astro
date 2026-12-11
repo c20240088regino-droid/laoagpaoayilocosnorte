@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import Section from '../components/Section.astro';
+import LandmarkCard from '../components/LandmarkCard.astro';
+import { landmarks } from '../data/landmarks';
+---
+
+<BaseLayout title="Heritage & Landmarks" description="Explore Laoag and Paoay's churches, historic landmarks, museums, and natural heritage.">
+  <PageHeader
+    eyebrow="Heritage & landmarks"
+    title="Stories in stone, faith & sand"
+    intro="Explore the architectural icons and natural landscapes that have shaped Laoag and Paoay."
+    image="/images/la-paz-dunes.jpg"
+  />
+  <Section eyebrow="Landmark catalog" title="Explore the heritage" intro="From Earthquake Baroque architecture to coastal landscapes, these six stops reveal the many layers of Ilocano heritage.">
+    <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      {landmarks.map((item) => <LandmarkCard item={item} />)}
+    </div>
+  </Section>
+</BaseLayout>

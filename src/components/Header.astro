@@ -1,0 +1,35 @@
+---
+const links = [
+  { href: '/', label: 'Home' },
+  { href: '/landmarks', label: 'Landmarks' },
+  { href: '/festivals', label: 'Festivals' },
+  { href: '/#overview', label: 'Visit' },
+];
+---
+
+<header class="site-header" data-header>
+  <nav class="container-shell flex h-20 items-center justify-between" aria-label="Primary navigation">
+    <a href="/" class="flex items-center gap-3" aria-label="Laoag and Paoay guide home">
+      <span class="grid h-10 w-10 place-items-center border border-white/50 text-xs font-bold">LN</span>
+      <span>
+        <span class="display block text-lg leading-none">Laoag & Paoay</span>
+        <span class="mt-1 block text-[9px] font-bold uppercase tracking-[0.22em] text-dune-light">Ilocos Norte</span>
+      </span>
+    </a>
+    <div class="hidden items-center gap-7 md:flex">
+      {links.map((link) => (
+        <a href={link.href} class="nav-link">{link.label}</a>
+      ))}
+      <button type="button" data-theme-toggle class="grid h-10 w-10 place-items-center rounded-full border border-white/40" aria-label="Toggle dark mode">
+        <span data-theme-icon aria-hidden="true">◐</span>
+      </button>
+    </div>
+    <button type="button" data-menu-toggle class="md:hidden" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+  </nav>
+  <div id="mobile-menu" class="hidden border-t border-white/20 bg-espresso px-5 py-5 md:hidden">
+    <div class="flex flex-col gap-4">
+      {links.map((link) => <a href={link.href} class="nav-link">{link.label}</a>)}
+      <button type="button" data-theme-toggle class="text-left">Toggle dark mode</button>
+    </div>
+  </div>
+</header>

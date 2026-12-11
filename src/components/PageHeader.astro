@@ -1,0 +1,17 @@
+---
+interface Props {
+  eyebrow: string;
+  title: string;
+  intro: string;
+  image: string;
+}
+const { eyebrow, title, intro, image } = Astro.props;
+---
+
+<section class="page-banner relative flex items-end text-white" style={`background-image: linear-gradient(90deg, rgba(43,33,27,.82), rgba(43,33,27,.18)), url('${image}')`}>
+  <div class="container-shell pb-14 pt-32">
+    <p class="eyebrow reveal !text-dune-light">{eyebrow}</p>
+    <h1 class="display reveal mt-3 max-w-3xl text-5xl leading-[1.02] md:text-7xl">{title}</h1>
+    <p class="reveal mt-5 max-w-xl text-base leading-7 text-white/80">{intro}</p>
+  </div>
+</section>
